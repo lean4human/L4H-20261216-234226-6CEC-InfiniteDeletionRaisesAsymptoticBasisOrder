@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234226-6CEC-InfiniteDeletionRaisesAsymptoticBasisOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1151a4e76042a2fd309d4a4d57d6b6eeefcead71bb26cc48909a94249079abd1",
+      "source": {
+        "revision": "d79733354876a56781d79b4ddd8e0c1e943e65a7",
+        "path": "README.md",
+        "sha256": "b9082caf820eac3f44c8f992906cac4b0c95504e268da3ff8201838657b1ccd2",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, Problem 881, the two paragraphs under the problem heading. The first defines minimality by deletion of any infinite subset. The second asks whether an infinite deletion can leave a basis of order one higher. The entry cites Erdős as [Er98].",
+        "prior_credit": "Paul Erdős posed the question. Max Guillabert later formalized a negative answer in Palomar. His example is an asymptotic additive basis of order seventeen that satisfies the infinite-deletion minimality hypothesis and has no infinite deletion leaving a basis of order eighteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $k\\in\\mathbb{N}$ and let $A\\subseteq\\mathbb{N}$ be an asymptotic additive basis of order $k$. Suppose that for every infinite subset $B\\subseteq A$, the set $A\\setminus B$ ceases to be an asymptotic additive basis of order $k$. Must there exist an infinite subset $B\\subseteq A$ for which $A\\setminus B$ is an asymptotic additive basis of order $k+1$?",
+          "title": "Erdős Problem 881 on infinite deletion from asymptotic additive bases",
+          "value": "This formulation fixes the number of summands and the scope of the deletion condition, so a proof or a counterexample answers the same question about asymptotic bases."
+        },
+        "zh": {
+          "statement": "设 $k\\in\\mathbb{N}$，且 $A\\subseteq\\mathbb{N}$ 是一个 $k$ 阶渐近加法基。假设对 $A$ 的每个无限子集 $B\\subseteq A$，删去 $B$ 后的 $A\\setminus B$ 都失去 $k$ 阶渐近加法基的性质。是否必存在一个无限子集 $B\\subseteq A$，使 $A\\setminus B$ 成为 $k+1$ 阶渐近加法基？",
+          "title": "Erdős 第 881 题的渐近加法基无限删除问题",
+          "value": "形式化明确了求和项数与删除条件的量词范围，使证明或反例都能直接回答同一个关于渐近加法基的问题。"
+        }
+      }
+    }
+  }
 }
